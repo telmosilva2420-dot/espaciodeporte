@@ -765,6 +765,26 @@
             <div class="py-10 md:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="blog-grid">
 
+                    <!-- Entrada: Relación entre el rendimiento en remoergómetro y en el agua -->
+                    <article data-categoria="remo evaluacion-rendimiento rendimiento-fisico" class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col hover:border-teal-500/50 transition-colors duration-300">
+                        <div class="h-48 overflow-hidden">
+                            <img src="Remo vs ergo.png" alt="Relación entre el rendimiento en remoergómetro y el rendimiento en el agua en remeros y remeras de alto nivel" class="w-full h-full object-cover object-center">
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold text-teal-400 uppercase tracking-wider mb-3">Remo · Evaluación del rendimiento físico</span>
+                            <h2 class="text-xl font-bold text-white mb-3 leading-snug">Relación entre el rendimiento en remoergómetro y el rendimiento en el agua en remeros y remeras de alto nivel</h2>
+                            <p class="text-slate-400 text-sm leading-relaxed flex-grow">El tiempo de 2000 m en remoergómetro se asocia de forma positiva, moderada a muy fuerte pero imperfecta, con el rendimiento en el agua. Es una excelente medida de la capacidad fisiológica específica, pero no captura la técnica, la coordinación de tripulación, el manejo del bote ni la relación potencia/masa.</p>
+                            <div class="flex items-center justify-between mt-6 pt-4 border-t border-slate-800">
+                                <span class="text-xs text-slate-500">2026</span>
+                                <div class="flex items-center gap-3">
+                                    <button onclick="compartirEntrada(event,'ergometro-vs-agua-remo','Relación entre el rendimiento en remoergómetro y el rendimiento en el agua')" class="text-slate-400 hover:text-teal-300 transition-colors" title="Compartir"><i data-lucide="share-2" class="w-4 h-4"></i></button>
+                                    <button onclick="descargarPDF('modal-ergometro-vs-agua-remo','Ergometro-vs-Agua-Remo')" class="text-slate-400 hover:text-teal-300 transition-colors" title="Guardar como PDF"><i data-lucide="file-text" class="w-4 h-4"></i></button>
+                                    <button onclick="abrirModalPorSlug('ergometro-vs-agua-remo')" class="text-teal-400 text-sm font-semibold hover:text-teal-300 transition-colors flex items-center gap-1">Leer más <i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
                     <!-- Entrada: Adaptaciones del sistema nervioso y del sistema endocrino al ejercicio -->
                     <article data-categoria="rendimiento-fisico metabolismo" class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col hover:border-teal-500/50 transition-colors duration-300">
                         <div class="h-48 overflow-hidden">
@@ -3167,6 +3187,117 @@
                 <span class="text-slate-500 text-sm">Remo de competición · Entrenamiento en altitud</span>
                 <button onclick="compartirEntrada(event,'entrenamiento-altitud-remo','Entrenamiento en altitud para el remo de competición')" class="text-sm text-slate-400 hover:text-teal-300 transition-colors mr-auto flex items-center gap-1.5"><i data-lucide="share-2" class="w-4 h-4"></i>Compartir</button>
                 <button onclick="cerrarModalAltitudRemo()" class="text-sm text-slate-400 hover:text-white transition-colors">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Relación entre el rendimiento en remoergómetro y en el agua -->
+    <div id="modal-ergometro-vs-agua-remo" class="fixed inset-0 z-[100] flex items-center justify-center p-4 hidden" role="dialog" aria-modal="true">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="cerrarModalErgometroAgua()"></div>
+        <div class="relative bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-2xl max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-slate-900 border-b border-slate-800 px-6 py-4 flex items-start justify-between gap-4 z-10">
+                <div>
+                    <span class="text-xs font-semibold text-teal-400 uppercase tracking-wider">Remo · 2026</span>
+                    <h2 class="text-xl font-extrabold text-white mt-1 leading-snug">Relación entre el rendimiento en remoergómetro y el rendimiento en el agua en remeros y remeras de alto nivel</h2>
+                </div>
+                <button onclick="cerrarModalErgometroAgua()" class="shrink-0 text-slate-400 hover:text-white transition-colors mt-1">
+                    <i data-lucide="x" class="w-6 h-6"></i>
+                </button>
+            </div>
+            <div class="px-6 py-6 space-y-5 text-slate-300 text-sm leading-relaxed">
+
+                <img src="Remo vs ergo.png" alt="Relación entre el rendimiento en remoergómetro y el rendimiento en el agua en remeros y remeras de alto nivel" class="w-full rounded-xl border border-slate-700">
+
+                <h3 class="text-base font-bold text-white pt-2">1. Resumen ejecutivo</h3>
+
+                <p>La evidencia acumulada en muestras de nivel mundial y junior de élite indica que existe una asociación positiva, moderada a muy fuerte, pero imperfecta entre el tiempo de 2000 m en remoergómetro (habitualmente Concept II) y el rendimiento en el agua (rankings o tiempos de 2000 m en competición). El ergómetro es una excelente medida de la capacidad fisiológica específica del remero, pero no es una medida completa del rendimiento en el agua: la técnica, la coordinación de tripulación, la habilidad de manejo del bote y la relación potencia/masa introducen una varianza adicional que el ergómetro no captura [1–4].</p>
+
+                <h3 class="text-base font-bold text-white pt-2">2. Magnitud de la asociación: estudios con rankings de campeonatos del mundo</h3>
+
+                <p>En una muestra de 562 remeros y remeras de categoría absoluta y ligera que compitieron en 23 eventos del Campeonato del Mundo de 2007, el tiempo de 2000 m en ergómetro correlacionó positivamente con el ranking final en 17 de 23 eventos; en 12 eventos los coeficientes fueron superiores a r = 0,50, con un rango de r = 0,51 a r = 0,78 [1]. Las asociaciones más altas se dieron en single ligero masculino (r = 0,78), single femenino (r = 0,75), single masculino (r = 0,72) y doble scull ligero masculino (r = 0,72) [1]. Sin embargo, los errores estándar de la estimación (SEE = 4,3 a 6,3 puestos) fueron demasiado grandes para predecir el ranking con precisión, incluso en los modelos más sensibles (R² = 0,60 en single ligero masculino; R² = 0,55 en single femenino) [1].</p>
+
+                <p>En 382 remeros y remeras júnior del Campeonato del Mundo Júnior de 2007 la correlación apareció en todos los eventos analizados, con un rango de r = 0,31 a r = 0,92; las más fuertes fueron single femenino júnior (r = 0,92, R² = 0,85, SEE = 2,0), single masculino júnior (r = 0,80) y doble scull femenino júnior (r = 0,79) [2].</p>
+
+                <p>Un análisis más reciente con 340 pares de rendimientos máximos de 2000 m (ergómetro y agua, en single scull) de 162 deportistas nacionales e internacionales a lo largo de 16 años confirmó la relación lineal y estimó su pendiente:</p>
+
+                <p class="text-center text-white font-mono text-xs sm:text-sm bg-slate-800/50 border border-slate-700 rounded-xl px-4 py-3">Tiempo<sub>agua</sub> = β<sub>0</sub> + β<sub>1</sub> · Tiempo<sub>erg</sub> + μ<sub>año</sub> + μ<sub>atleta</sub> + ε</p>
+
+                <p>con β<sub>0</sub> = 17,70 s (IC 95 %: 8,43–26,97) y β<sub>1</sub> = 0,87 (IC 95 %: 0,81–0,93), ambos p &lt; 0,001 [4]. Es decir, las mejoras en el ergómetro se trasladan al agua con una pendiente ligeramente inferior a la unidad, lo que revela que la relación no es perfecta: hay atletas que rinden mejor (hasta 32,8 s más rápidos) y peor (hasta 51,1 s más lentos) de lo predicho por su ergómetro [4].</p>
+
+                <h3 class="text-base font-bold text-white pt-2">3. Moderadores de la relación</h3>
+
+                <h4 class="text-sm font-bold text-white pt-1">3.1 Tipo de embarcación (nº de tripulantes)</h4>
+
+                <p>El patrón más consistente en ambos estudios de campeonatos es que la correlación es mayor en botes pequeños y menor en botes grandes [1,2]:</p>
+
+                <ul class="space-y-3 pl-1">
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span>Botes pequeños (single, doble, dos sin timonel): r = 0,44–0,78 en absoluto [1] y r = 0,64–0,92 en júnior [2].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span>Botes grandes (cuádruple, cuatro, ocho): r = 0,33–0,63 en absoluto [1] y r = 0,31–0,70 en júnior [2].</span></li>
+                </ul>
+
+                <p>La explicación es doble: (i) en botes grandes el resultado depende de la sincronización y coordinación colectiva, factores que el ergómetro no evalúa porque la producción de potencia es individual [1,2]; y (ii) existen limitaciones estadísticas (menor número de tripulaciones y mayor dispersión de nivel por ranking) [1,2]. Paralelamente, los remeros con mejores tiempos de ergómetro tienden a seleccionarse en botes grandes, más estables y menos exigentes en habilidades de equilibrio, donde la condición física pesa más [1,2].</p>
+
+                <h4 class="text-sm font-bold text-white pt-1">3.2 Masa corporal y escalamiento alométrico</h4>
+
+                <p>Uno de los hallazgos más relevantes es que el ergómetro favorece desproporcionadamente a los remeros pesados, algo que no ocurre en el agua. En 49 remeros júnior de élite, la velocidad en ergómetro correlacionó significativamente con la masa corporal (r = 0,68, p &lt; 0,001), mientras que la velocidad en single al agua casi no correlacionó (r = 0,039, p = 0,79) [3]. La varianza en velocidad acuática explicada únicamente por el ergómetro fue de apenas R² = 28,9 % (r = 0,538), pero al añadir la masa corporal en un modelo alométrico se elevó a R² = 59,2 % [3]:</p>
+
+                <p class="text-center text-white font-mono text-xs sm:text-sm bg-slate-800/50 border border-slate-700 rounded-xl px-4 py-3">V<sub>agua</sub> = 1,19 · V<sub>erg</sub><sup>1,87</sup> · m<sup>−0,425</sup></p>
+
+                <p>expresión que equivale a la relación «potencia-peso» (V<sub>erg</sub> · m<sup>−0,23</sup>)<sup>1,87</sup>; simplemente correlacionando V<sub>erg</sub> · m<sup>−0,23</sup> con la velocidad en el agua se obtiene r = 0,77 [3]. El exponente negativo de la masa confirma el efecto de arrastre (drag) que el peso añade en el agua y que el ergómetro no penaliza. Consistente con esto, los análisis morfológicos de 1 148 remeros finalistas de mundiales muestran que el morfotipo modifica la velocidad a lo largo de los tramos de 50 m de forma específica por categoría y sexo, con los remeros altos y robustos dominando en el single [5].</p>
+
+                <h4 class="text-sm font-bold text-white pt-1">3.3 Diferencias entre sexos</h4>
+
+                <p>Las correlaciones ergómetro–agua son similares entre hombres y mujeres dentro de cada tipo de bote, con valores algo más altos en mujeres (p. ej., single júnior femenino r = 0,92 vs. masculino r = 0,80) [2]; en absoluto, el single femenino (r = 0,75) fue superior al masculino (r = 0,72) y el single ligero masculino alcanzó r = 0,78 [1]. La brecha de rendimiento entre sexos es del ~13 % en ergómetro (364 s vs. 416 s en la muestra senior; 387 s vs. 445 s en júnior) [1,2] y de ~10–11 % en el agua [1,2], lo que concuerda con que el ergómetro de 2000 m depende fuertemente de la masa libre de grasa (r = −0,91) y del V̇O₂máx (r = −0,90), y con que la diferencia sexual en el ergómetro se reduce a ~4 % cuando se empareja por masa libre de grasa y V̇O₂máx [6]. Es decir, parte de la diferencia entre sexos en la relación ergómetro–agua es de naturaleza antropométrica y no técnica.</p>
+
+                <h4 class="text-sm font-bold text-white pt-1">3.4 Condiciones ambientales y momento de la medición</h4>
+
+                <p>Los residuales del modelo mixto muestran efectos aleatorios de «año/día de competición» con un rango de −15,43 s a +47,98 s, atribuibles fundamentalmente al viento y al estado del agua [4]. Además, la comparación directa muestra una diferencia sistemática de velocidad: 3,66 m/s en single al agua frente a 4,96 m/s en ergómetro, con un sesgo de 1,30 m/s y límites de concordancia de ±0,30 m/s [3]. Esto refuerza que el ergómetro no debe interpretarse como un equivalente absoluto del rendimiento acuático, sino como un predictor ajustado por condiciones y masa [3,4].</p>
+
+                <h3 class="text-base font-bold text-white pt-2">4. Qué explica la parte de varianza no compartida: la técnica</h3>
+
+                <p>La evidencia más reciente identifica variables técnicas concretas que determinan la velocidad del bote y que no existen en el ergómetro:</p>
+
+                <ul class="space-y-3 pl-1">
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span>En 47 carreras de 2000 m instrumentadas (singles y dos sin timonel masculinos y femeninos), los mayores efectos sobre la velocidad fueron la cadencia de palada, la fuerza media y de pico en el carro/porta-remos y la potencia; tras ajustar por potencia y cadencia, el ángulo de catch siguió mostrando efectos sustanciales, y un mayor ángulo de catch resultó ventajoso por la componente de sustentación de la pala [7]. También fueron relevantes la tasa de desarrollo de fuerza y los «slips» de catch y finish [7].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span>Al comparar remeros júnior con élite (n = 52), los élites fueron superiores en fuerza media en el gate, distancia por palada, distancia de recuperación y ángulo de catch, con tamaños de efecto grandes (d &gt; 1,2) [8]. La velocidad del bote mostró asociaciones grandes a muy grandes con la potencia de 7 paladas máximas, la potencia media de 500 m y la fuerza isométrica (IMTP) [8].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span>En 12 remeras de élite en pruebas de «seat racing», el tiempo de 2000 m en ergómetro no discriminó entre seleccionadas y no seleccionadas (ES = 0,2; IC 90 %: −0,6 a 1,1; p = 0,63), pese a que las tripulaciones seleccionadas fueron 4,60 % más rápidas (13,5 s sobre 1500 m); en cambio, la fuerza de miembros inferiores sí discriminó (ES = 1,1; p = 0,03) [9]. Los autores señalan que técnicas beneficiosas en el ergómetro (p. ej., «rushing» al catch, tirón hasta el cuello, balanceo excesivo) pueden ser contraproducentes en el agua, y que el ergómetro no exige equilibrio, reacción a compañeros ni manejo de la pala [9].</span></li>
+                </ul>
+
+                <p>Un avance metodológico reciente propone cuantificar esa habilidad técnica como el residuo entre rendimiento acuático real y predicho: el «on-water delta» [4]. Este índice mostró una correlación moderada a grande con el ranking subjetivo de entrenadores expertos (ρ = 0,59, p &lt; 0,05 en hombres; ρ = 0,40 en mujeres) y, al eliminar el efecto de la capacidad fisiológica y del ambiente, permite comparar la habilidad técnica «pura» entre remeros [4]. Es, por tanto, la forma más directa de operacionalizar la relación ergómetro–agua cuando el objetivo es investigar la técnica.</p>
+
+                <h3 class="text-base font-bold text-white pt-2">5. Implicaciones prácticas y perspectivas (ciclo olímpico LA28)</h3>
+
+                <ul class="space-y-3 pl-1">
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span><strong class="text-white">1. El ergómetro es un criterio necesario pero no suficiente</strong> de rendimiento en el agua: rango de correlaciones r ≈ 0,51–0,78 en absoluto y r ≈ 0,64–0,92 en botes pequeños júnior, con SEE que impiden predecir rankings exactos [1,2].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span><strong class="text-white">2. Escalar por masa:</strong> utilizar el ratio tipo potencia-peso V<sub>erg</sub> · m<sup>−0,23</sup> mejora sustancialmente la capacidad predictiva (R² de 28,9 % a 59,2 %) y debería emplearse cuando se comparan remeros de categorías de peso distintas [3].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span><strong class="text-white">3. Interpretar con cautela las selecciones basadas solo en el ergómetro,</strong> especialmente en botes de tripulación y en mujeres de nivel homogéneo, donde la fuerza de piernas y la técnica de tripulación aportan información adicional [9].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span><strong class="text-white">4. Combinar potencia máxima y capacidad aeróbica:</strong> con el cambio de los Juegos de 2028 a 1500 m, la potencia máxima de palada adquiere mayor peso. Un protocolo de 10 paladas (5 de entrada + 5 máximas a 40 paladas/min) demostró fiabilidad casi perfecta entre sesiones (ICC = 0,92–0,99) y relaciones casi perfectas con el rendimiento de 2000 m (r = 0,93) y de 1500 m (r = 0,94), lo que lo convierte en una herramienta válida para perfilar remeros y estimar la reserva anaeróbica [10].</span></li>
+                    <li class="flex gap-3"><span class="text-teal-400 mt-0.5 shrink-0"><i data-lucide="chevron-right" class="w-4 h-4"></i></span><span><strong class="text-white">5. Medir en el agua:</strong> la evaluación de la técnica debe hacerse con sistemas instrumentados (fuerza y ángulo en el porta-remos, GPS) durante el paleo real, y no inferirse de las pruebas de ergómetro, porque las demandas de fuerza, amplitud y temporalidad difieren entre ambos medios [7,8].</span></li>
+                </ul>
+
+                <h3 class="text-base font-bold text-white pt-2">6. Conclusión</h3>
+
+                <p>En remeros y remeras de alto nivel, el rendimiento en remoergómetro y el rendimiento en el agua presentan una relación positiva e intensa en botes pequeños (r ≈ 0,7–0,9), moderada en botes grandes (r ≈ 0,3–0,6) y claramente dependiente de la masa corporal, de modo que el ergómetro sobrevalora a los remeros pesados respecto a su rendimiento acuático [1–3]. La varianza no compartida (~40 % o más en el mejor de los casos) se explica por la habilidad técnica y de tripulación, la morfología y las condiciones ambientales, que hoy pueden cuantificarse mediante índices como el on-water delta [4] y el uso conjunto de variables técnicas y de fuerza/potencia [7,8,10]. Por lo tanto, el ergómetro debe considerarse un indicador de la capacidad fisiológica del remero más que un predictor directo del resultado en el agua.</p>
+
+                <h3 class="text-base font-bold text-white pt-2">Referencias</h3>
+                <div class="bg-slate-800/50 border border-slate-700 rounded-xl px-5 py-4 text-xs space-y-2">
+                    <p>[1] Mikulić P, Smoljanović T, Bojanić I, Hannafin JA, Matković BR. Relationship between 2000-m rowing ergometer performance times and World Rowing Championships rankings in elite-standard rowers. <em>Journal of Sports Sciences</em>. 2009;27(9):907-913. DOI: 10.1080/02640410902911950</p>
+                    <p>[2] Mikulić P, Smoljanović T, Bojanić I, Hannafin J, Pedišić Ž. Does 2000-m rowing ergometer performance time correlate with final rankings at the World Junior Rowing Championship? A case study of 398 elite junior rowers. <em>Journal of Sports Sciences</em>. 2009;27(4):361-366. DOI: 10.1080/02640410802600950</p>
+                    <p>[3] Nevill AM, Beech C, Holder RL, Wyon M. Scaling concept II rowing ergometer performance for differences in body mass to better reflect rowing in water. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>. 2010;20(1):122-127. DOI: 10.1111/j.1600-0838.2008.00874.x</p>
+                    <p>[4] Jones S, Bailey C, Thomas D, et al. A novel measure to quantify technical ability in on-water rowing. <em>Journal of Sports Sciences</em>. 2025;43(14):1300-1308. DOI: 10.1080/02640414.2025.2493020</p>
+                    <p>[5] De Larochelambert Q, Del Vecchio S, Leroy A, Duncombe S, Toussaint JF, Sedeaud A. Body and Boat: Significance of Morphology on Elite Rowing Performance. <em>Frontiers in Sports and Active Living</em>. 2020;2:597676. DOI: 10.3389/fspor.2020.597676</p>
+                    <p>[6] Yoshiga CC, Higuchi M. Rowing performance of female and male rowers. <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>. 2003;13(5):317-321. DOI: 10.1034/j.1600-0838.2003.00321.x</p>
+                    <p>[7] Holt AC, Aughey RJ, Ball K, Hopkins WG, Siegel R. Technical Determinants of On-Water Rowing Performance. <em>Frontiers in Sports and Active Living</em>. 2020;2:589013. DOI: 10.3389/fspor.2020.589013</p>
+                    <p>[8] Legge N, Slattery K, O'Meara D, et al. Physical and technical attributes associated with on-water rowing performance in junior and elite rowers. <em>Journal of Sports Sciences</em>. 2024;42(18):1716-1726. DOI: 10.1080/02640414.2024.2408521</p>
+                    <p>[9] Lawton TW, Cronin JB, McGuigan MR. Factors That Affect Selection of Elite Women's Sculling Crews. <em>International Journal of Sports Physiology and Performance</em>. 2013;8(1):38-43. DOI: 10.1123/ijspp.8.1.38</p>
+                    <p>[10] Astridge DJ, Sandford GN, Peeling P, Goods PSR, Girard O, Binnie MJ. Maximal peak power from a reliable and race-specific protocol is associated with both 2000 m and 1500 m elite rowing performance. <em>Journal of Sports Sciences</em>. Publicado en línea el 18 de diciembre de 2025:1-9. DOI: 10.1080/02640414.2025.2605838</p>
+                </div>
+
+            </div>
+            <div class="sticky bottom-0 bg-slate-900 border-t border-slate-800 px-6 py-4 flex items-center justify-between">
+                <span class="text-slate-500 text-sm">Remo de competición · Ergómetro y agua</span>
+                <button onclick="compartirEntrada(event,'ergometro-vs-agua-remo','Relación entre el rendimiento en remoergómetro y el rendimiento en el agua')" class="text-sm text-slate-400 hover:text-teal-300 transition-colors mr-auto flex items-center gap-1.5"><i data-lucide="share-2" class="w-4 h-4"></i>Compartir</button>
+                <button onclick="cerrarModalErgometroAgua()" class="text-sm text-slate-400 hover:text-white transition-colors">Cerrar</button>
             </div>
         </div>
     </div>
@@ -7256,6 +7387,11 @@
         }
         function cerrarModalAltitudRemo() {
             document.getElementById('modal-entrenamiento-altitud-remo').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function cerrarModalErgometroAgua() {
+            document.getElementById('modal-ergometro-vs-agua-remo').classList.add('hidden');
             document.body.style.overflow = '';
         }
 
